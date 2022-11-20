@@ -15,3 +15,7 @@ Baseline classifiers chosen are Logistic Regression, Decision Tree, and Isolatio
 Performance is kinda poor on these Baseline classifiers: precision, and recall vary greatly across the models. Logistic Regression just predicts the majority class (ie- transaction is OK).
 
 <b>Final Random-Forest achieves a Recall-score of approximately 99.99% indicating that False-Negatives are absolutely minimal.</b>
+
+
+Additionally, here's a live-dashboard that pulls data from BigQuery to show the latest model's feature-importances:
+![image](https://user-images.githubusercontent.com/32123572/202913671-4504f5cb-ddc8-489d-8bb6-690028bfa975.png)
