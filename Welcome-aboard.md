@@ -11,12 +11,13 @@ Here's a quick demo of what's supposed to happen when you upload the file onto G
 ![Demonstration-GIF](https://user-images.githubusercontent.com/32123572/202913188-915fd2e7-a937-4038-a3d7-fe67f96bc459.gif)
 
 Essentially:
+```
 You upload the batch Train/Test file onto GCS --> 
    A Google Cloud Function monitors these Creation events --> 
-     Triggers an Airflow DAG -->
+     The function triggers an Airflow DAG -->
        The Airflow DAG trains and registers a model, dataset-reports, etc. onto GCS itself -->
          Ingests these dataset-reports into BigQuery --> 
            Archives the source files on GCS again to enable monitoring of new-file creation events.
-
+```
 
 ![image](https://user-images.githubusercontent.com/32123572/202913387-f83ddad7-b9d2-4433-a7a7-87ee2cc91dbd.png)
