@@ -1,4 +1,6 @@
-# Welcome to the wikis for my Credit Card Fraud Detection Machine Learning pipeline on GCP!
+# Welcome aboard!
+
+These are the wiki pages for my Credit Card Fraud Detection Machine Learning pipeline on GCP!
 
 If you're a financial analyst looking to quickly identify fraudulent transactions in your dataset, look no further.
 
