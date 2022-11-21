@@ -19,10 +19,3 @@ Performance is kinda poor on these Baseline classifiers: precision, and recall v
 1. This is a highly imbalanced dataset. We could use `SMOTE`, `upsampling`, `downsampling`, or `class-weights`. A few articles and blogs all concured that tweaking `class-weights` is the most effective route. Additionally, I felt `upsampling` might lead to false-feeding data to our model, and `downsampling` might lead to loss of informative signals.
 
 2. `Precision`-`Recall` curves are more appropriate for imbalanced classes than an `AUC`-`ROC` curve. This is mainly because the `False-Positive Rate` in `AUC`-`ROC` doesn't reflect things well when `False-Positives` are low.
-
-
-<b>Final Random-Forest achieves a Recall-score of approximately 99.99% indicating that False-Negatives are absolutely minimal.</b>
-
-
-Additionally, here's a [live-dashboard](https://datastudio.google.com/reporting/f3a30b51-99d9-473c-bb08-fa81c8bf01a8) that pulls data from BigQuery to show the latest model's feature-importances:
-![image](https://user-images.githubusercontent.com/32123572/202913671-4504f5cb-ddc8-489d-8bb6-690028bfa975.png)
