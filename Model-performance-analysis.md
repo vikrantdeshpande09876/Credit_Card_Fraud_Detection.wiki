@@ -1,3 +1,5 @@
+## First a brief overview of the data and feature-engineering
+
 This anonymized credit-card transactions dataset is available [here](https://github.com/CapitalOneRecruiting/DS).
 
 The unbalanced dataset is comprised of artificial customer transactions with a few outlier cases where fraud was detected. There's only ~1.6% fraudulent cases.
