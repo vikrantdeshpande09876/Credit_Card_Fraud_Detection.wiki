@@ -8,7 +8,7 @@ The framework provided in this repo, should let you fluently create your own GCP
 The Airflow pipeline itself, is meant for training, deploying and analyzing the `Random Forest` model.
 
 
-Here's a quick demo of what's supposed to happen when you upload the file onto GCS.
+Here's a quick demo of what's supposed to happen when you upload a Train/Test file onto GCS in the configured bucket.
 
 ![Demonstration-GIF](https://user-images.githubusercontent.com/32123572/202913188-915fd2e7-a937-4038-a3d7-fe67f96bc459.gif)
 
