@@ -14,6 +14,13 @@ Baseline classifiers chosen are Logistic Regression, Decision Tree, and Isolatio
 
 Performance is kinda poor on these Baseline classifiers: precision, and recall vary greatly across the models. Logistic Regression just predicts the majority class (ie- transaction is OK).
 
+## Important points to remember for a Machine Learning enthusiast:
+
+1. This is a highly imbalanced dataset. We could use `SMOTE`, `upsampling`, `downsampling`, or `class-weights`. A few articles and blogs all concured that tweaking `class-weights` is the most effective route. Additionally, I felt `upsampling` might lead to false-feeding data to our model, and `downsampling` might lead to loss of informative signals.
+
+2. `Precision`-`Recall` curves are more appropriate for imbalanced classes than an `AUC`-`ROC` curve. This is mainly because the `False-Positive Rate` in `AUC`-`ROC` doesn't reflect things well when `False-Positives` are low.
+
+
 <b>Final Random-Forest achieves a Recall-score of approximately 99.99% indicating that False-Negatives are absolutely minimal.</b>
 
 
