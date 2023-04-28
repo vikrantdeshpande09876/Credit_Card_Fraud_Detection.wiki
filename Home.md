@@ -6,7 +6,7 @@ A crucial aspect for credit-card companies to recognize fraudulent activity and 
 1. `FP` - Companies lose around 33% loyal customers due to blocked transactions. An excellent article by Stripe [here](https://stripe.com/guides/state-of-online-fraud).
 2. `FN` - On the other hand, fraudulent transactions going unnoticed could lead to potential lawsuits, operational dispute fees, etc.
 
-A subtle line needs to be drawn and my main focus here is to reduce blocked-transactions of legitimate customers: Type-II error.
+A subtle line needs to be drawn and my main focus here is to reduce blocked-transactions of legitimate customers, as well as block the truly fraudulent transactions.
 
 If you're a financial analyst looking to quickly identify fraudulent transactions in your dataset, look no further.
 
