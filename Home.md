@@ -3,8 +3,8 @@
 These are the wiki pages for my Credit Card Fraud Detection Machine Learning pipeline on GCP!
 
 A crucial aspect for credit-card companies to recognize fraudulent activity and not charge customers for items they didn't purchase.
-1. Companies lose around 33% loyal customers due to blocked transactions. An excellent article by Stripe [here](https://stripe.com/guides/state-of-online-fraud). `FP`
-2. On the other hand, fraudulent transactions going unnoticed could lead to potential lawsuits, operational dispute fees, etc. `FN`
+1. `FP` - Companies lose around 33% loyal customers due to blocked transactions. An excellent article by Stripe [here](https://stripe.com/guides/state-of-online-fraud).
+2. `FN` - On the other hand, fraudulent transactions going unnoticed could lead to potential lawsuits, operational dispute fees, etc.
 
 A subtle line needs to be drawn and my main focus here is to reduce blocked-transactions of legitimate customers: Type-II error.
 
